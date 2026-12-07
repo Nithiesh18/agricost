@@ -20,6 +20,7 @@ import market5 from '../assets/market5.jpg';
 import footer from '../assets/footer.png';
 import logo from '../assets/farmer.png';
 import { useEffect } from "react";
+import { Link } from "react-router-dom";
 
 
 export default function Home() {
@@ -55,17 +56,17 @@ return (
 <h2 className="category_txt">Shop by Categories</h2>
 <a href="/categories"><h2 className="view_all"><u>View All</u></h2></a>
 <div className="category-grid">
-<a href="/warehouses"><CategoryCard  title="Vegetables" image={vegtable} items="120+ Items"/></a>
-<a href="/warehouses"><CategoryCard title="Fruits" image={fruits} items="60+ Items"/></a>
-<a href="/warehouses"><CategoryCard title="Grains" image={grains} items="40+ Items"/></a>
-<a href="/warehouses"><CategoryCard title="Dhals" image={dhal} items="20+ Items"/></a>
-<a href="/warehouses"><CategoryCard title="Spices" image={spices} items="15+ Items"/></a>
-<a href="/warehouses"><CategoryCard title="Essentials" image={essential} items="18+ Items"/></a>
+<Link to="/warehouses"><CategoryCard  title="Vegetables" image={vegtable} items="120+ Items"/></Link>
+<Link to="/warehouses"><CategoryCard title="Fruits" image={fruits} items="60+ Items"/></Link>
+<Link to="/warehouses"><CategoryCard title="Grains" image={grains} items="40+ Items"/></Link>
+<Link to="/warehouses"><CategoryCard title="Dhals" image={dhal} items="20+ Items"/></Link>
+<Link to="/warehouses"><CategoryCard title="Spices" image={spices} items="15+ Items"/></Link>
+<Link to="/warehouses"><CategoryCard title="Essentials" image={essential} items="18+ Items"/></Link>
 
 </div>
 
 <h2 className="category_txt">Warehouses</h2>
-<a href="/warehouses"><h2 className="view_all"><u>View All</u></h2></a>
+<Link to="/warehouses"><h2 className="view_all"><u>View All</u></h2></Link>
 <div className="warehouse-grid">
 <WarehouseCard name="Thoraipakkam warehouse" image={market1} time="🕑20 mins | 8.8 km" items="600+ Products"/>
 <WarehouseCard name="Navallur warehouse" image={market2} time="🕑15 mins | 5 km" items="500+ Products"/>

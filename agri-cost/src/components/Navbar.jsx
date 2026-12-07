@@ -1,7 +1,7 @@
 import "../styles/navbar.css";
 import farmer from "../assets/farmer.png";
 import { useEffect, useState } from "react";
-import { useNavigate } from "react-router-dom";
+import { useNavigate ,Link} from "react-router-dom";
 
 export default function Navbar() {
   const [showMenu, setShowMenu] = useState(false);
@@ -32,11 +32,11 @@ export default function Navbar() {
       </div>
       <div className="navbar_pages">
           <ul>
-          <a href="./"><li>Home</li></a>
-          <a href="./categories"><li>Categories</li></a>
-          <a href="./warehouses"><li>WareHouse</li></a>
-          <a href="./#contact"><li onClick={handleContactClick}>About Us</li></a>
-          <a href="./#contact"><li onClick={handleContactClick}>Contacts</li></a>
+          <Link to="./"><li>Home</li></Link>
+          <Link to="./categories"><li>Categories</li></Link>
+          <Link to="./warehouses"><li>WareHouse</li></Link>
+          <Link to="./#contact"><li onClick={handleContactClick}>About Us</li></Link>
+          <Link to="./#contact"><li onClick={handleContactClick}>Contacts</li></Link>
 
         </ul>
         </div>
@@ -63,15 +63,15 @@ export default function Navbar() {
       {showMenu && (
         <div className="dropdown_menu">
 
-          <a href="/profile">
+          <Link to="/profile">
             <i className="fa-solid fa-user"></i>
             Profile
-          </a>
+          </Link>
 
-          <a href="/orders">
+          <Link to="/orders">
             <i className="fa-solid fa-box"></i>
             Orders
-          </a>
+          </Link>
 
           <button
             onClick={() => {
@@ -91,19 +91,19 @@ export default function Navbar() {
 ) : (
   <div className="btn_actions">
 
-    <a href="/cart">
+    <Link to="/cart">
       <h4 className="cart">
         <i className="fa-solid fa-cart-shopping"></i> Carts
       </h4>
-    </a>
+    </Link>
 
-    <a href="/signup">
+    <Link to="/signup">
       <button>Sign Up</button>
-    </a>
+    </Link>
 
-    <a href="/login">
+    <Link to="/login">
       <button>Login</button>
-    </a>
+    </Link>
 
   </div>
 )}
