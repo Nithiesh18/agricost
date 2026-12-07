@@ -1,5 +1,5 @@
 import "../styles/cards.css";
-import { useNavigate } from "react-router-dom";
+import { useNavigate,Link } from "react-router-dom";
 
 
 export default function WarehouseCard({ name,image,time,items }) {
@@ -16,7 +16,7 @@ return (
 <div className="warehouse-info">
 <h4>{name}</h4>
 <h5>{items}</h5>
-<a href="/warehouse/:id"><button className="view-products">View Products</button></a>
+<Link to="/warehouse/:id"><button className="view-products">View Products</button></Link>
 </div>
 </div>
 );

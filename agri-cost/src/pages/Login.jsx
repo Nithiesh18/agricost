@@ -1,6 +1,6 @@
 import { useState } from "react";
 import axios from "axios";
-import { useNavigate } from "react-router-dom";
+import { useNavigate,Link } from "react-router-dom";
 import '../styles/register.css';
 import farmer from '../assets/farmer-Photoroom.png';
 
@@ -57,7 +57,7 @@ export default function Login() {
       <br /><br />
 
       <button onClick={login} className="register-buuton">Login</button>
-      <a href="/signup"><span className="already">Not have account?</span></a>
+      <Link to="/signup"><span className="already">Not have account?</span></Link>
 
       </div>
     </div>

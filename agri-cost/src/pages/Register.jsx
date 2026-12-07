@@ -1,7 +1,7 @@
 
 import { useState } from "react";
 import axios from "axios";
-import { useNavigate } from "react-router-dom";
+import { useNavigate,Link } from "react-router-dom";
 import '../styles/register.css';
 import farmer from '../assets/farmer-Photoroom.png';
 
@@ -110,7 +110,7 @@ function Register() {
                 Register
             </button>
 
-            <a href="/login"><span className="already">Already have account?</span></a>
+            <Link to="/login"><span className="already">Already have account?</span></Link>
 
         </div>
     </div>
