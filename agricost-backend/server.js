@@ -182,8 +182,14 @@ app.post("/register", async (req, res) => {
     });
   }
 });
+app.get("/", (req, res) => {
+  res.send("AgriCost Backend is Running!");
+});
 
 // Server
-app.listen(3000, () => {
-  console.log("Server Running");
+// Server
+const PORT = process.env.PORT || 5000;
+
+app.listen(PORT, "0.0.0.0", () => {
+  console.log(`Server Running on port ${PORT}`);
 });
