@@ -1,0 +1,11 @@
+
+services:
+  - type: web
+    name: agricost-frontend
+    runtime: static
+    buildCommand: cd agri-cost && npm install && npm run build
+    staticPublishPath: agri-cost/build
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
