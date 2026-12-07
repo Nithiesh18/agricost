@@ -1,0 +1,173 @@
+.search{
+  margin: 20px;
+  height: 5vh;
+  width: 90vh;
+  padding: 18px;
+  border-radius: 16px;
+  box-shadow: 2px 2px 5px grey;
+  border: none;
+  margin-left: 61vh;
+  opacity: 0.7;
+
+}
+.cart{
+  background-color:  #ffffff;
+  color: #8ee28f;
+  position: absolute;
+  display: flex;
+  right: 25vh;
+  top: 6px;
+}
+.banner{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50px;
+
+}
+.banner img{
+  height: 50vh;
+  width: 85%;
+  border-radius: 30px;
+  box-shadow: 3px 4px 3px rgb(187, 183, 183);
+}
+
+/* .slider{
+  width:122vh;
+  height:28vh;
+  overflow:hidden;
+  border-radius:12px;
+  margin-left: 43vh;
+  box-shadow: 5px 5px 3px gray;
+} */
+
+/* Slides container */
+/* .slides{
+  display:flex;
+  animation: slide 24s infinite;
+} */
+
+/* Each image takes FULL slider width */
+/* .slides img{
+  width:123vh;
+  height:28vh;
+  object-fit:cover;
+  flex-shrink:0;
+} */
+
+/* ONE BY ONE ANIMATION */
+/* @keyframes slide { */
+
+  /* Image 1 */
+  /* 0%,20% {
+    transform: translateX(0);
+  } */
+
+  /* Slide to Image 2 */
+  /* 25%,45% {
+    transform: translateX(-830px);
+  } */
+
+  /* Slide to Image 3 */
+  /* 50%,70% {
+    transform: translateX(-1640px);
+  } */
+
+  /* Slide to Image 4 */
+  /* 75%,95% {
+    transform: translateX(-2460px);
+  } */
+
+  /* Restart */
+  /* 100% {
+    transform: translateX(0);
+  } */
+.cart-container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+} 
+
+.search-box input {
+  width: 300px;
+  padding: 8px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+  margin: 20px 0;
+}
+
+.order-card {
+  display: flex;
+  align-items: center;
+  background: #8ee28f;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+.order-card img {
+  width: 90px;
+  height: 90px;
+  border-radius: 10px;
+  object-fit: cover;
+  margin-right: 15px;
+}
+
+.order-info {
+  flex: 1;
+}
+
+.order-actions button {
+  margin-right: 8px;
+  padding: 5px 10px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+.delete-btn {
+  background-color: white;
+  padding: 4px;
+  border-radius: 10px;
+  box-shadow: 2px 2px 2px gray;
+  margin-left: 15vh;
+  font-weight: 400;
+}
+
+.order-price {
+  background: #8ee28f;
+  color: black;
+  padding: 10px 15px;
+  border-radius: 8px;
+  font-weight: bold;
+  margin-right: 10vh;
+}
+
+.summary-box {
+  margin-top: 20px;
+  background: #f4f4f4;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 3px 3px 3px gray;
+}
+.your_cart{
+  font-size: xx-large;
+  color: green;
+  margin: 10px;
+}
+.pay_btn{
+  color: white;
+  background-color: red;
+  padding: 4px;
+  border-radius: 10px;
+  margin-left: 67vh;
+  font-weight: bold;
+  width: 15vh;
+  height: 7vh;
+
+
+}
+.details{
+  display: inline-block;
+}

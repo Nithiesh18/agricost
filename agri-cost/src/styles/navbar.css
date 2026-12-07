@@ -1,0 +1,131 @@
+.navbar {
+  background-color: white;
+  height: 12vh;
+   position: relative;
+   box-shadow: 3px 3px 3px rgb(208, 206, 206);
+}
+.logo img{
+  height: 13vh;
+  width: 13vh;
+  display: inline-block;
+}
+.logo h1{
+  display: flex;
+  display: inline-block;
+  position: absolute;
+  margin-top: 15px;
+  font-size:x-large;
+  font-style: italic;
+  color: #17b11a;
+  
+}
+.logo h3{
+  display: flex;
+  display: inline-block;
+  position: absolute;
+  margin-top: 48px;
+  font-size:small;
+  font-style: italic;
+  opacity: 0.6;
+}
+.btn_actions{
+  display: flex;
+  display: inline-block;
+  position: absolute;
+  margin-left: 164vh;
+  margin-top: 4.5vh;
+}
+.btn_actions a{
+  padding: 10px;
+}
+.btn_actions button{
+  padding: 6px;
+  border-radius: 5px;
+  background-color: rgb(10, 109, 10);
+  color: aliceblue;
+  box-shadow: 2px 2px 2px grey;
+  width: 9vh;
+  
+}
+.logo{
+  display: inline-block;
+}
+.user_logo{
+  display: inline-block;
+  margin: 10px;
+  margin-left: 5vh;
+}
+
+.navbar_pages{
+  position: absolute;
+  color:#17b11a;
+  margin-top: none;
+  display: inline-block;
+  top: 30px;
+  left: 68vh;
+}
+.navbar_pages li{
+  display: inline-block;
+  margin-left: 30px;
+  font-style: italic;
+  font-weight: 700;
+}
+
+
+
+
+
+
+
+.profile_container{
+    position: absolute;
+    cursor: pointer;
+}
+
+.profile_icon{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 18px;
+    color: green;
+}
+
+.profile_icon i{
+    font-size: 35px;
+}
+
+.dropdown_menu{
+    position: absolute;
+    top: 50px;
+    right: 0;
+    width: 180px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+    overflow: hidden;
+    z-index: 1000;
+}
+
+.dropdown_menu a,
+.dropdown_menu button{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    padding: 12px 15px;
+    text-decoration: none;
+    border: none;
+    background: white;
+    color: black;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.dropdown_menu a:hover,
+.dropdown_menu button:hover{
+    background: #f3f3f3;
+}
+
+.dropdown_menu button{
+    color: red;
+}

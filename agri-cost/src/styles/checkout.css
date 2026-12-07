@@ -1,0 +1,116 @@
+.checkout-container {
+  max-width: 420px;
+  margin: auto;
+  padding: 15px;
+  background: #f5f5f5;
+  min-height: 100vh;
+}
+
+.checkout-card {
+  background: #8be28c;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+.checkout-item {
+  display: grid;
+  grid-template-columns: 1fr 70px 50px 80px;
+  align-items: center;
+  margin: 8px 0;
+}
+
+.qty-badge {
+  background: red;
+  color: white;
+  text-align: center;
+  border-radius: 20px;
+  padding: 4px;
+}
+
+.price {
+  font-weight: bold;
+  color: #b30000;
+}
+
+.coupon-btn {
+  margin-top: 10px;
+  width: 100%;
+  background: #2c8c2c;
+  color: white;
+  border: none;
+  padding: 8px;
+  border-radius: 6px;
+}
+
+.details-box {
+  background: white;
+  border-radius: 10px;
+  padding: 12px;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.total {
+  font-weight: bold;
+}
+
+.payment-bar {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  max-width: 420px;
+  width: 100%;
+  display: flex;
+}
+
+.gpay {
+  background: white;
+  padding: 12px;
+  flex: 1;
+  border-radius: 10px 0 0 10px;
+}
+
+.place-order {
+  flex: 2;
+  background: red;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 0 10px 10px 0;
+  font-weight: bold;
+}
+large{
+    font-size: large;
+}
+.payment-select{
+    border: none;
+    font-size: medium;
+    cursor: pointer;
+    border: none;
+    outline: none;
+    box-shadow: none;
+    background: transparent;
+    padding-left: 10px;
+    display: inline-block;
+}
+.payment-preview {
+  margin-top: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.payment-preview img {
+  height: 30px;
+  object-fit: contain;
+  position: absolute;
+  margin-top: 25px;
+  margin-left: 12vh;
+}
