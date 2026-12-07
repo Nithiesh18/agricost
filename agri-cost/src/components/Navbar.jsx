@@ -35,8 +35,8 @@ export default function Navbar() {
           <Link to="./"><li>Home</li></Link>
           <Link to="./categories"><li>Categories</li></Link>
           <Link to="./warehouses"><li>WareHouse</li></Link>
-          <Link to="./#contact"><li onClick={handleContactClick}>About Us</li></Link>
-          <Link to="./#contact"><li onClick={handleContactClick}>Contacts</li></Link>
+          <a href="./#contact"><li onClick={handleContactClick}>About Us</li></a>
+          <a href="./#contact"><li onClick={handleContactClick}>Contacts</li></a>
 
         </ul>
         </div>
@@ -45,11 +45,11 @@ export default function Navbar() {
       {user ? (
   <div className="btn_actions">
 
-    <a href="/cart">
+    <Link to="/cart">
       <h4 className="cart">
         <i className="fa-solid fa-cart-shopping"></i> Carts
       </h4>
-    </a>
+    </Link>
 
     <div className="profile_container">
       <div
